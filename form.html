@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Submit Product</title>
+  <style>
+    body { font-family: sans-serif; background: #eef9ee; padding: 20px; }
+    form {
+      background: white; padding: 20px; border-radius: 8px;
+      box-shadow: 0 0 8px #aaa; max-width: 400px; margin: auto;
+    }
+    input, textarea {
+      width: 100%; padding: 10px; margin-top: 10px;
+      border: 1px solid #ccc; border-radius: 5px;
+    }
+    button {
+      background: green; color: white; border: none;
+      padding: 10px 20px; margin-top: 15px;
+      border-radius: 5px; cursor: pointer;
+    }
+    h2 { text-align: center; color: green; }
+  </style>
+</head>
+<body>
+
+<h2>📝 Submit Your Product</h2>
+
+<form action="mailto:your-email@example.com" method="POST" enctype="text/plain">
+  <label>Product Name:</label>
+  <input type="text" name="Product Name" required>
+
+  <label>Price (₹):</label>
+  <input type="text" name="Price" required>
+
+  <label>Your Name:</label>
+  <input type="text" name="Seller Name" required>
+
+  <label>Village / City:</label>
+  <input type="text" name="Location">
+
+  <label>WhatsApp Number:</label>
+  <input type="text" name="Contact Number">
+
+  <label>Description:</label>
+  <textarea name="Description" rows="3"></textarea>
+
+  <button type="submit">Send Details</button>
+</form>
+
+</body>
+</html>
